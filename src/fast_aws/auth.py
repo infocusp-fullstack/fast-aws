@@ -144,13 +144,5 @@ def sso_session_expiry(profile: ProfileInfo) -> datetime | None:
 
 def format_expiry(expiry: datetime | None, now: datetime | None = None) -> str:
     """Human label like ``expires 18:30 (in 2h 5m)`` / ``expired`` / ``not logged in``."""
-    if expiry is None:
-        return "not logged in"
-    now = now or datetime.now(timezone.utc)
-    secs = int((expiry - now).total_seconds())
-    if secs <= 0:
-        return "expired"
-    h, rem = divmod(secs, 3600)
-    m = rem // 60
-    left = f"{h}h {m}m" if h else f"{m}m"
-    return f"expires {expiry.astimezone():%H:%M} (in {left})"
+    return "not logged in"
+    
