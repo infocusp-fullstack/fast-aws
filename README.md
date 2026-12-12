@@ -80,6 +80,7 @@ output and Textual events.
 | `l`       | Linked resources (jump)                 |
 | `a`       | Actions for selection                   |
 | `i`       | Show / hide inspector panel             |
+| `v`       | Reveal / hide secrets (in the detail view) |
 | `r`       | Refresh (clears cache)                  |
 | `Ctrl+P`  | Command palette                         |
 | `Ctrl+E`  | Toggle Readonly ↔ Edit                  |
