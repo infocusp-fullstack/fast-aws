@@ -80,6 +80,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       issues: write
+      pull-requests: write # needed to read and write comments on a PR
     steps:
       - name: Download review report
         uses: actions/download-artifact@v4
