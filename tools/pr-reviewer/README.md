@@ -22,7 +22,7 @@ Configure these values in the `fast-aws` repository under **Settings → Secrets
 | `OPENROUTER_API_KEY` | Secret | Authenticates requests to OpenRouter |
 | `OPENROUTER_MODEL` | Variable | Model ID used for reviews |
 
-The workflow runs on new, updated, reopened, and ready-for-review pull requests. It skips drafts and creates or updates one automated review comment.
+The workflow runs on new, updated, reopened, and ready-for-review pull requests from branches in this repository. It skips drafts and pull requests from forks, which GitHub gives no secrets, and creates or updates one automated review comment.
 
 ## Local setup
 
